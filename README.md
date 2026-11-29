@@ -40,6 +40,7 @@ Vous pouvez aussi parcourir directement les recettes ci-dessous sur GitHub. Chaq
 - [Crêpes sucrées](./patisserie/fr/crepes.md) · [EN](./patisserie/en/crepes.md)
 - [Fondant au chocolat et mascarpone de Cyril Lignac](./patisserie/fr/fondant-chocolat-mascarpone.md) · [EN](./patisserie/en/fondant-chocolat-mascarpone.md)
 - [Gâteau au fromage blanc](./patisserie/fr/gateau-fromage-blanc.md) · [EN](./patisserie/en/gateau-fromage-blanc.md)
+- [Gâteau léger au fromage blanc, peu sucré](./patisserie/fr/gateau-leger-fromage-blanc.md) · [EN](./patisserie/en/gateau-leger-fromage-blanc.md)
 - [Gâteau praliné façon grand cru](./patisserie/fr/gateau-praline-grand-cru.md) · [EN](./patisserie/en/gateau-praline-grand-cru.md)
 - [Gâteau roulé](./patisserie/fr/gateau-roule.md) · [EN](./patisserie/en/gateau-roule.md)
 - [Fer à cheval (Henneke)](./patisserie/fr/henneke.md) · [EN](./patisserie/en/henneke.md)
